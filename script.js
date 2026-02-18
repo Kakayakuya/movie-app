@@ -1,8 +1,4 @@
-const apiKey = '27b46a4d0441e33d5fb9f1f12cbe6c3c';
-const API_URL = `https://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&api_key=${apiKey}&page=1`;
-const IMG_PATH = 'https://image.tmdb.org/t/p/w1280';
-const SEARCH_API = `https://api.themoviedb.org/3/search/movie?api_key=${apiKey}&query="`;
-
+import { API_URL, IMG_PATH, SEARCH_API } from "./config";
 
 const main = document.querySelector("#main");
 const form = document.getElementById('form');
